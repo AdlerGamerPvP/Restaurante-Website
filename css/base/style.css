@@ -1,0 +1,17 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-txt-lg);
+  font-size: var(--txt-nm);
+  color: var(--color-black);
+  background-color: var(--color-background);
+  max-width: 100%;
+  margin: 0px;
+}
+
+header{
+    font-family: var(--font-txt-lg);
+    font-size: 22px;
+    color: var(--color-black);
+}

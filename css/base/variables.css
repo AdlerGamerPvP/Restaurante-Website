@@ -1,0 +1,26 @@
+:root{
+    /*--Colors--*/
+    --color-first: #3F48CC;
+    --color-second: #FF000A;
+    --color-second-darker: #C50008;
+    --color-third: #FFC927;
+    --color-third-darker: #BE961E;
+    --color-black: #000000;
+    --color-white: #ffffff;
+    --color-background: #F8DCBC;
+
+    /*--Fonts--*/
+
+    --font-txt-lg: "Kedebideri", sans-serif;
+    --font-txt-nm: "DM Sans", sans-serif;
+    --font-txt-sm: "DM Sans", sans-serif;
+
+
+    /*--Text Size--*/
+
+    --txt-lg: 32px;
+    --txt-nm: 16px;
+    --txt-sm: 12px;
+
+
+}
