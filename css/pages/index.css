@@ -1,0 +1,91 @@
+header{
+    display: flex;
+    padding: 8px 8px 3px;
+    background-color: var(--color-second);
+    background-image: url(/assets/img/patterns/pattern-tb.svg);
+    height: 82px;
+}
+
+header div{
+    display: flex;
+    align-items: center;
+}
+
+.header-nav{
+    display: flex;
+    align-items: center;
+    position: relative;
+    left: 25%;
+    gap: 53px;
+}
+
+.header-button{
+    border-style: solid;
+    border-color: transparent;
+    border-radius: 5px;
+    padding: 10px;
+    width: 87px;
+    height: 35px;
+    text-align: center;
+}
+
+header p{
+      text-shadow:
+    -1px -1px 0 var(--color-second),
+     0   -1px 0 var(--color-second),
+     1px -1px 0 var(--color-second),
+     1px  0   0 var(--color-second),
+     1px  1px 0 var(--color-second),
+     0    1px 0 var(--color-second),
+    -1px  1px 0 var(--color-second),
+    -1px  0   0 var(--color-second);
+}
+
+
+
+
+.color-first{
+    background-color: var(--color-first);
+}
+
+.color-second{
+    background-color: var(--color-second);
+}
+
+.color-third{
+    background-color: var(--color-third);
+}
+
+
+
+
+footer{
+    display: flex;
+    padding: 8px 8px 3px;
+    background-color: var(--color-second);
+    background-image: url(/assets/img/patterns/pattern-tb.svg);
+    height: 82px;
+}
+
+.footer-left{
+    position: relative;
+    left: 75px;
+}
+
+.footer-container{
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+
+.footer-info{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.footer-info img{
+    width: 16px;
+    height: 16px;
+}
