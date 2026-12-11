@@ -222,8 +222,8 @@ footer{
 
 .side-deco-left{
     position: absolute;
-    left:1px;
-    top: 82px;
+    left: -0.5px;
+    top: 89px;
     width: 33px;
     height: 737px;
     z-index: -1;
@@ -231,8 +231,8 @@ footer{
 
 .side-deco-right{
     position: absolute;
-    right:1px;
-    top: 82px;
+    right:-0.5px;
+    top: 89px;
     width: 33px;
     height: 737px;
     z-index: -1;
@@ -243,5 +243,6 @@ footer{
     top: 10px;
     height:33px;
     width:100%;
-    background-image: url(/assets/img/patterns/pattern-og.svg);
+    background-image: url(/assets/img/patterns/pattern-tb.svg);
+    background-repeat: repeat-x;
 }
