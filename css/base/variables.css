@@ -22,5 +22,12 @@
     --txt-nm: 16px;
     --txt-sm: 12px;
 
+    /*--Font Width--*/
+
+    --weight-txt-lg: 700;
+    --weight-txt-nm: 400;
+    --weight-txt-sm: 400;
+
+
 
 }
