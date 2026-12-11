@@ -237,3 +237,11 @@ footer{
     height: 737px;
     z-index: -1;
 }
+
+.deco-pagebreak{
+    position: relative;
+    top: 10px;
+    height:33px;
+    width:100%;
+    background-image: url(/assets/img/patterns/pattern-og.svg);
+}
