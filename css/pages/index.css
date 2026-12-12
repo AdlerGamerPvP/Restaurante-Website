@@ -1,9 +1,12 @@
+/* header classes */
+
 header{
     display: flex;
     padding: 8px 8px 3px;
     background-color: var(--color-second);
     background-image: url(/assets/img/patterns/pattern-tb.svg);
     height: 82px;
+    width: 100%;
 }
 
 header div{
@@ -41,9 +44,11 @@ header p{
     -1px  0   0 var(--color-second);
 }
 
+
+/* index classes */
 .index-page{
     display: flex;
-    padding: 94px 44px 143px 0 ;
+    padding: 94px 44px 50px 0 ;
 }
 
 .index-page img{
@@ -53,7 +58,7 @@ header p{
 .index-content{
     display: flex;
     flex-direction: column;
-    width: 1000px;
+    width: 900px;
     height: 485px;
     gap: 85px;
 }
@@ -91,6 +96,8 @@ header p{
 
 .index-cards{
     display: flex;
+    box-sizing: border-box;
+    width: 800px;
     gap: 12px;
     text-align: center;
     align-items: center;
@@ -107,6 +114,68 @@ header p{
     height: 40px;
 }
 
+/* food menu items */
+
+
+.food-menu{
+    display: flex;
+    padding: 14px 7px;
+    height: 800px;
+    justify-content: center;
+}
+
+.food-menu-container{
+    display:grid;
+    grid-template-columns: repeat(5, 1fr);
+    overflow-x: auto;
+    border: 5px solid var(--color-second);
+    border-radius: 10px;
+    padding: 10px;
+    height: 625px;
+    width: 90%;
+    gap:20px;
+}
+
+.food-menu-cards{
+    display: flex;
+    flex-direction: row;
+    width: 800px;
+    height: 212px;
+}
+
+.food-menu-cards img{
+    width: 365px;
+    height: 296px;
+}
+
+.food-menu-text{
+    display: flex;
+    flex-direction: column;
+    width: 361px;
+    height: 192px;
+    padding: 0 0 25px 25px;
+    gap: 9px;
+}
+
+.food-menu-title{
+    font-size: var(--txt-lg);
+    font-family: var(--font-txt-lg);
+    font-weight: var(--weight-txt-lg);
+
+}
+
+.food-menu-subtitle{
+    font-size: var(--txt-nm);
+    font-family: var(--font-txt-nm);
+    font-weight: var(--weight-txt-nm);
+}
+
+
+.food-menu-price{
+    font-size: var(--txt-lg);
+    font-family: var(--font-txt-nm);
+    font-weight: var(--weight-txt-lg);
+}
 
 
 
@@ -158,12 +227,7 @@ header p{
 
 
 
-
-
-
-
-
-
+/* footer classes */
 
 footer{
     display: flex;
@@ -179,8 +243,8 @@ footer{
 }
 
 .footer-container{
-    position: relative;
-    left: 62%;
+    position: sticky;
+    left: 75%;
     display: grid;
     grid-template-columns: repeat(2, 100px);   
     column-gap: 25px;
@@ -206,7 +270,7 @@ footer{
 
 
 
-
+/* miscellaneous stuff used for everything */
 
 .color-first{
     background-color: var(--color-first);
@@ -222,17 +286,18 @@ footer{
 
 .side-deco-left{
     position: absolute;
-    left: -0.5px;
-    top: 89px;
+    left:-0.75px;
+    top: -4px;
     width: 33px;
     height: 737px;
     z-index: -1;
+    
 }
 
 .side-deco-right{
     position: absolute;
-    right:-0.5px;
-    top: 89px;
+    right:-0.75px;
+    top: -4px;
     width: 33px;
     height: 737px;
     z-index: -1;
@@ -245,4 +310,12 @@ footer{
     width:100%;
     background-image: url(/assets/img/patterns/pattern-tb.svg);
     background-repeat: repeat-x;
+    background-color: transparent;
+}
+
+.flex-box{
+    position: relative;
+    display: flex;
+    width:fit-content;
+    margin: 0 auto;
 }
