@@ -122,6 +122,7 @@ header p{
     padding: 14px 7px;
     height: 800px;
     justify-content: center;
+    align-items: center;
 }
 
 .food-menu-container{
@@ -131,7 +132,7 @@ header p{
     border: 5px solid var(--color-second);
     border-radius: 10px;
     padding: 10px;
-    height: 625px;
+    height: 650px;
     width: 90%;
     gap:20px;
 }
@@ -178,37 +179,198 @@ header p{
 }
 
 
+/* Reservation classes */
+
+.reservation{
+    box-sizing: border-box;
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    height: 776px;
+    justify-content: center;
+    align-items: center;
+}
+
+.reservation-container{
+    display: flex;
+    gap: 500px;
+    justify-content: center;
+    align-items: center;
+}
+
+.reservation-list{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.reservation-list-top{
+    width: 383px;
+    border: 2px solid var(--color-black);
+    font-size: var(--txt-lg);
+    font-family: var(--font-txt-lg);
+    font-weight: var(--weight-txt-lg);
+    text-align: center;
+    background-color: var(--color-second);
+}
+
+
+.reservation-list-bottom{
+    box-sizing: border-box;
+    width: 383px;
+    height: 492px;
+    background-color: var(--color-second);
+    padding: 76px 22px 216px;
+
+}
+
+
+.input-box{
+    position: relative;
+    box-sizing: border-box;
+    padding: 7px 0 11px 10px ;
+    display: flex;
+    width: 332px;
+    border: 2px solid var(--color-second);
+    border-radius: 3px;
+    background-color: var(--color-black);
+    color: var(--color-white);
+    font-family: var(--font-txt-nm);
+    font-size: var(--txt-nm);
+    justify-content: center;
+    align-items: center;
+}
+
+.input{
+    width: 300px;
+    height: 20px;
+    color: var(--color-white);
+    background-color: var(--color-black);
+    border: 0 transparent;
+}
+
+.input:focus{
+    outline: transparent;
+}
+
+
+.popup-menu{
+    width: 305px;
+    height: 20px;
+    padding-bottom: 7px;
+    color: var(--color-white);
+    justify-content: center;
+    background-color: transparent;
+    border-color: transparent;
+    appearance: none;
+}
+
+.popup-menu-open{
+    position: absolute;
+    left: 300px;
+    pointer-events: none;
+
+}
+
+.reservation-submit{
+    border: 2px solid var(--color-second);
+    border-radius: 10px ;
+    background-color: var(--color-black);
+    color: var(--color-white);
+    font-family: var(--font-txt-nm);
+    font-size: var(--txt-nm);
+}
 
 
 
+/* About page Classes */
+
+.about-page{
+    display: flex;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 65px;
+    height: 750px;
+}
+.about-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.about-cards{
+    width:224px;
+    background-color: var(--color-second-darker);
+    border: 1px solid var(--color-black);
+    border-radius: 5px;
+    padding: 2px 10px;
+    gap: 5px;
+    align-items: center;
+}
+
+.about-address{
+    width: 238px;
+    height: 289px;
+    padding: 5px;
+    background-color: var(--color-second);
+    border: 1px solid var(--color-black);
+    border-radius: 5px;
+    align-items: center;
+}
+
+.about-address-title{
+    padding: 5px;
+    font-size: var(--txt-nm);
+    font-family: var(--font-txt-nm);
+    font-weight: var(--weight-txt-nm);
+}
+
+.about-address-text{
+    font-size: var(--txt-nm);
+    font-family: var(--font-txt-nm);
+    font-weight: var(--weight-txt-nm);
+}
+
+.about-contact{
+    width: 238px;
+    height: 289px;
+    padding: 5px;
+    background-color: var(--color-second);
+    border: 1px solid var(--color-black);
+    border-radius: 5px;
+    align-items: center;
+}
+
+.about-contact-title{
+    padding: 5px;
+    font-size: var(--txt-nm);
+    font-family: var(--font-txt-nm);
+    font-weight: var(--weight-txt-nm);
+}
+
+.about-contact-text{
+    font-size: var(--txt-nm);
+    font-family: var(--font-txt-nm);
+    font-weight: var(--weight-txt-nm);
+}
 
 
 
+.about-story{
+    border: 2px solid var(--color-black);
+    background-color: var(--color-second);
+    padding: 13px;
+    height: 400px;
+    margin: 105px 0 0 32px;
+    overflow-y: auto;
+}
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+.about-story-text{
+    font-size: var(--txt-nm);
+    font-family: var(--font-txt-nm);
+    font-weight: var(--weight-txt-nm);
+}
 
 
 
@@ -307,10 +469,11 @@ footer{
     position: relative;
     top: 10px;
     height:33px;
-    width:100%;
+    width: 100%;
     background-image: url(/assets/img/patterns/pattern-tb.svg);
     background-repeat: repeat-x;
     background-color: transparent;
+    overflow-x: hidden;
 }
 
 .flex-box{
